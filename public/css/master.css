@@ -25,6 +25,32 @@ li p, tr p, td p {
   margin: 5px 0px;
 }
 
+.featured-talk td:last-child a {
+  margin-left: -0.3em;
+  padding: 0.5em 0.6em 0.6em 0.3em;
+  font-size: 20px;
+  font-weight: 600;
+  background-image: url("../imgs/highlight-streak.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+.featured-talk td:first-child p {
+  position: relative;
+}
+
+.featured-talk td:first-child p::before {
+  content: "⭐";
+  position: absolute;
+  top: 50%;
+  right: calc(100% + 0.35em);
+  line-height: 1;
+  transform: translateY(-50%);
+}
+
 .dom-card li {
   line-height: 27px;
 }
